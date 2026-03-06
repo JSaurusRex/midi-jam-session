@@ -1,0 +1,101 @@
+[gd_scene format=3 uid="uid://cl63v2h50l6lq"]
+
+[ext_resource type="Script" uid="uid://b72ljvw5ijjy4" path="res://Scripts/MidiTest.gd" id="1_3dogw"]
+[ext_resource type="PackedScene" uid="uid://oymaq5ncajvq" path="res://Prefabs/fake_piano.tscn" id="2_r5l72"]
+
+[node name="Main" type="Node2D" unique_id=428774407]
+script = ExtResource("1_3dogw")
+
+[node name="Control" type="Control" parent="." unique_id=269989933]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1147.0
+offset_bottom = 649.0
+
+[node name="fake_piano" parent="Control" unique_id=63628058 instance=ExtResource("2_r5l72")]
+
+[node name="server_switch" type="CheckButton" parent="Control" unique_id=643559254]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -110.0
+offset_top = 39.0
+offset_right = -12.0
+offset_bottom = 70.0
+grow_horizontal = 0
+text = "Server"
+
+[node name="go_online_button" type="Button" parent="Control" unique_id=458937662]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -101.0
+offset_top = 81.0
+offset_right = -21.0
+offset_bottom = 112.0
+grow_horizontal = 0
+text = "go online"
+
+[node name="refresh_midi" type="Button" parent="Control" unique_id=1889492206]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -90.5
+offset_top = 22.0
+offset_right = 73.5
+offset_bottom = 53.0
+grow_horizontal = 2
+text = "refresh midi devices"
+
+[node name="midi_device" type="Label" parent="Control" unique_id=1755864146]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.018000001
+offset_left = -112.5
+offset_top = 58.0
+offset_right = 70.5
+offset_bottom = 88.318
+grow_horizontal = 2
+text = "midi devices: "
+
+[node name="username" type="LineEdit" parent="Control" unique_id=630835189]
+layout_mode = 1
+offset_left = 28.0
+offset_top = 32.0
+offset_right = 195.5
+offset_bottom = 69.0
+placeholder_text = "username"
+
+[node name="ip_address" type="LineEdit" parent="Control" unique_id=1544161148]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -189.0
+offset_top = 128.0
+offset_right = -21.5
+offset_bottom = 165.0
+grow_horizontal = 0
+placeholder_text = "IP address"
+
+[node name="Players" type="Label" parent="Control" unique_id=888107748]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 120.0
+offset_right = 60.0
+offset_bottom = 143.0
+text = "Players: "
+
+[node name="margin" type="LineEdit" parent="Control" unique_id=1738536663]
+layout_mode = 0
+offset_right = 68.5
+offset_bottom = 31.0
+placeholder_text = "Delay Margin in Ms"
+
+[connection signal="pressed" from="Control/go_online_button" to="." method="_on_go_online_button_pressed"]
+[connection signal="pressed" from="Control/refresh_midi" to="." method="_on_refresh_midi_pressed"]

@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://oymaq5ncajvq"]
+
+[ext_resource type="Script" uid="uid://cd7jf636njk5r" path="res://Scripts/fake_piano.gd" id="1_eupx0"]
+[ext_resource type="AudioStream" uid="uid://druh4jdcvlv44" path="res://Audio/piano_E3.ogg" id="2_ex58p"]
+[ext_resource type="Script" uid="uid://i8qmh35fwd2l" path="res://Scripts/fake_piano_audio_player.gd" id="3_k0pqd"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_6w285"]
+font_size = 25
+
+[node name="fake_piano" type="Node" unique_id=63628058]
+script = ExtResource("1_eupx0")
+
+[node name="test_text" type="Label" parent="." unique_id=2045352943]
+offset_left = 306.0
+offset_top = 191.0
+offset_right = 774.0
+offset_bottom = 334.0
+text = "Midi!!"
+label_settings = SubResource("LabelSettings_6w285")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="sound_players" type="Node" parent="." unique_id=5833185]
+
+[node name="sound" type="AudioStreamPlayer" parent="sound_players" unique_id=1793818263]
+stream = ExtResource("2_ex58p")
+script = ExtResource("3_k0pqd")
+
+[node name="sound2" type="AudioStreamPlayer" parent="sound_players" unique_id=174326160]
+stream = ExtResource("2_ex58p")
+script = ExtResource("3_k0pqd")
+
+[node name="sound3" type="AudioStreamPlayer" parent="sound_players" unique_id=23033405]
+stream = ExtResource("2_ex58p")
+script = ExtResource("3_k0pqd")
+
+[node name="sound4" type="AudioStreamPlayer" parent="sound_players" unique_id=130453546]
+stream = ExtResource("2_ex58p")
+script = ExtResource("3_k0pqd")
+
+[node name="sound5" type="AudioStreamPlayer" parent="sound_players" unique_id=664234879]
+stream = ExtResource("2_ex58p")
+script = ExtResource("3_k0pqd")
+
+[node name="sound6" type="AudioStreamPlayer" parent="sound_players" unique_id=1713262203]
+stream = ExtResource("2_ex58p")
+script = ExtResource("3_k0pqd")
+
+[node name="sound7" type="AudioStreamPlayer" parent="sound_players" unique_id=988246985]
+stream = ExtResource("2_ex58p")
+script = ExtResource("3_k0pqd")
+
+[node name="sound8" type="AudioStreamPlayer" parent="sound_players" unique_id=162471278]
+stream = ExtResource("2_ex58p")
+script = ExtResource("3_k0pqd")
+
+[node name="sound9" type="AudioStreamPlayer" parent="sound_players" unique_id=1603418162]
+stream = ExtResource("2_ex58p")
+script = ExtResource("3_k0pqd")
+
+[node name="sound10" type="AudioStreamPlayer" parent="sound_players" unique_id=1020119123]
+stream = ExtResource("2_ex58p")
+script = ExtResource("3_k0pqd")
+
+[node name="sound11" type="AudioStreamPlayer" parent="sound_players" unique_id=1807197029]
+stream = ExtResource("2_ex58p")
+script = ExtResource("3_k0pqd")
